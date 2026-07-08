@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Link Test Harness — Short URLs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <h1>Deep Link Test Harness — Short URLs</h1>
+      <p class="subtitle">Exact scenarios list</p>
+    </header>
+
+    <main>
+      <div class="scenarios">
+        <div class="scenarios-head">
+          <span class="col">#</span>
+          <span class="col">Scenario</span>
+          <span class="col">Actions</span>
+        </div>
+
+        <!-- Native -->
+        <div class="scenarios-row">
+          <span class="col index">1</span>
+          <div class="col">
+            <div class="title">Native — Old Short URL</div>
+            <div class="url">https://mobiletakeaway.co.uk/01G</div>
+            <div class="tags">
+              <span class="tag">native</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://mobiletakeaway.co.uk/01G">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://mobiletakeaway.co.uk/01G">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">2</span>
+          <div class="col">
+            <div class="title">Native — New Short URL</div>
+            <div class="url">https://mobiletakeaway.co.uk/ma/01G</div>
+            <div class="tags">
+              <span class="tag">native</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://mobiletakeaway.co.uk/ma/01G">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://mobiletakeaway.co.uk/ma/01G">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">3</span>
+          <div class="col">
+            <div class="title">Native — Old invalid URL</div>
+            <div class="url">https://mobiletakeaway.co.uk/01Giiiiih</div>
+            <div class="tags">
+              <span class="tag">native</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://mobiletakeaway.co.uk/01Giiiiih">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://mobiletakeaway.co.uk/01Giiiiih">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">4</span>
+          <div class="col">
+            <div class="title">Native — New invalid URL</div>
+            <div class="url">https://mobiletakeaway.co.uk/ma/01Guuuu</div>
+            <div class="tags">
+              <span class="tag">native</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://mobiletakeaway.co.uk/ma/01Guuuu">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://mobiletakeaway.co.uk/ma/01Guuuu">Copy URL</button>
+          </div>
+        </div>
+
+        <!-- Foodhub -->
+        <div class="scenarios-row">
+          <span class="col index">5</span>
+          <div class="col">
+            <div class="title">Foodhub — Old Short URL</div>
+            <div class="url">https://foodhub.co.uk/AYII</div>
+            <div class="tags">
+              <span class="tag">foodhub</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://foodhub.co.uk/AYII">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://foodhub.co.uk/AYII">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">6</span>
+          <div class="col">
+            <div class="title">Foodhub — New Short URL</div>
+            <div class="url">https://foodhub.co.uk/ma/AYII</div>
+            <div class="tags">
+              <span class="tag">foodhub</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://foodhub.co.uk/ma/AYII">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://foodhub.co.uk/ma/AYII">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">7</span>
+          <div class="col">
+            <div class="title">Foodhub — Old invalid URL</div>
+            <div class="url">https://foodhub.co.uk/AYI</div>
+            <div class="tags">
+              <span class="tag">foodhub</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://foodhub.co.uk/AYI">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://foodhub.co.uk/AYI">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">8</span>
+          <div class="col">
+            <div class="title">Foodhub — New invalid URL</div>
+            <div class="url">https://foodhub.co.uk/ma/AYI</div>
+            <div class="tags">
+              <span class="tag">foodhub</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://foodhub.co.uk/ma/AYI">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://foodhub.co.uk/ma/AYI">Copy URL</button>
+          </div>
+        </div>
+
+        <!-- Franchise -->
+        <div class="scenarios-row">
+          <span class="col index">9</span>
+          <div class="col">
+            <div class="title">Franchise — Old Short URL</div>
+            <div class="url">https://bigfoodie.co.uk/zZCU</div>
+            <div class="tags">
+              <span class="tag">franchise</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://bigfoodie.co.uk/zZCU">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://bigfoodie.co.uk/zZCU">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">10</span>
+          <div class="col">
+            <div class="title">Franchise — New Short URL</div>
+            <div class="url">https://bigfoodie.co.uk/ma/zZCU</div>
+            <div class="tags">
+              <span class="tag">franchise</span>
+              <span class="tag">short-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://bigfoodie.co.uk/ma/zZCU">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://bigfoodie.co.uk/ma/zZCU">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">11</span>
+          <div class="col">
+            <div class="title">Franchise — Old invalid URL</div>
+            <div class="url">https://bigfoodie.co.uk/zZC</div>
+            <div class="tags">
+              <span class="tag">franchise</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://bigfoodie.co.uk/zZC">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://bigfoodie.co.uk/zZC">Copy URL</button>
+          </div>
+        </div>
+
+        <div class="scenarios-row">
+          <span class="col index">12</span>
+          <div class="col">
+            <div class="title">Franchise — New invalid URL</div>
+            <div class="url">https://bigfoodie.co.uk/ma/zZC</div>
+            <div class="tags">
+              <span class="tag">franchise</span>
+              <span class="tag">invalid-url</span>
+            </div>
+          </div>
+          <div class="col actions">
+            <button class="btn open" data-url="https://bigfoodie.co.uk/ma/zZC">Open</button>
+            <button class="btn btn--secondary copy" data-url="https://bigfoodie.co.uk/ma/zZC">Copy URL</button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="muted small">Deep Link Test Harness — Short URLs</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
